@@ -1,0 +1,6 @@
+outs:
+- md5: 7d9f9ae6ca0af56a8ca8662c2fe36ed5
+  size: 361
+  isexec: true
+  hash: md5
+  path: wine_sample.csv
